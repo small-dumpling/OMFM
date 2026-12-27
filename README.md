@@ -2,7 +2,7 @@
 
 **Learning to Control on the Fly: Online Meta Flow Matching across Unknown Dynamics**
 
-[Paper on OpenReview](https://openreview.net/forum?id=ivjv3EHaaU)
+[Paper](https://openreview.net/forum?id=ivjv3EHaaU)
 
 In this work, we study finite-horizon control of physical systems with unknown and varying dynamics.
 As operating conditions change, the same initial state and control inputs can lead to different outcomes.
