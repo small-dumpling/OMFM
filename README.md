@@ -19,7 +19,7 @@ Across seven control settings on five dynamical systems, OMFM reduces control co
 
 We evaluate OMFM on Pendulum, CartPole, the one-dimensional Kuramoto–Sivashinsky equation (KS1D), two-dimensional Kolmogorov flow, and two-dimensional smoke transport (Smoke2D). OMFM achieves the lowest mean control cost in all seven settings reported in Table 1 of the paper. The largest reductions occur in Smoke2D domain control (35.42%) and KS1D spectrum matching (28.70%).
 
-[![Pendulum phase trajectories under in-distribution and out-of-distribution dynamics, followed by smoke density snapshots for FTML-Policy and OMFM.](figs/fig3.png)](figs/fig3.png)
+[![Pendulum phase trajectories under in-distribution and out-of-distribution dynamics, followed by smoke density snapshots for FTML-Policy and OMFM.](figs/fig3.gif)](figs/fig3.gif)
 
 **Control performance.** Panel (a) compares Pendulum trajectories under in-distribution (ID) and out-of-distribution (OOD) dynamics. In the ID example, OMFM reaches the target (red star) with less overshoot than FTML-Policy and Unicorn. Panel (b) shows Smoke2D boundary control, where OMFM leaves less residual smoke than FTML-Policy at intermediate times.
 
